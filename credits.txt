@@ -1,0 +1,35 @@
+EchoFree | Acoustic Echo Cancellation Lab
+Listening files and interactive source material
+
+LibriSpeech (c) 2014 by Vassil Panayotov
+LibriSpeech ASR corpus, dev-clean, 16 kHz mono
+https://www.openslr.org/12/
+Source and adapted demonstration recordings under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Based on LibriVox readings. No affiliation or endorsement is implied.
+
+John Rose, reader 1272
+Tik-Tok of Oz, King Kaliko, chapter 135031
+Planet of the Damned, chapter 141231
+
+E. Tavano, reader 1462
+Alexander's Bridge (version 2), chapters 170138, 170142 and 170145
+
+For each scene see its source.json, with exact utterance IDs, placement in seconds,
+room configuration, seed, shared gain and per-file SHA-256.
+  audio/conversation/source.json
+  audio/hall/source.json
+  audio/move/source.json
+  audio/soft/source.json
+
+Changes include assembling excerpts, removing DC offset, fading boundaries,
+setting source levels and mixing simulated echoes, mild loudspeaker nonlinearity
+and background noise. Filtered tracks are time-aligned processing results.
+The two reference tracks contain the edited readings. The Signal lab uses
+their first twelve seconds from Double talk for a separate browser experiment.
+These are simulations assembled from human readings. No private microphone,
+Microsoft challenge audio or measured room files are part of this site.
+
+Reference
+V. Panayotov, G. Chen, D. Povey and S. Khudanpur.
+LibriSpeech, an ASR corpus based on public domain audio books. ICASSP 2015.

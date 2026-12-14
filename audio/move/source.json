@@ -1,0 +1,76 @@
+{
+  "id": "move",
+  "title": "Path change",
+  "duration": 18.4,
+  "far": [
+    [
+      0,
+      "1272-141231-0004"
+    ],
+    [
+      5.2,
+      "1272-141231-0005"
+    ],
+    [
+      11.2,
+      "1272-141231-0016"
+    ],
+    [
+      13.18,
+      "1272-141231-0020"
+    ]
+  ],
+  "near": [
+    [
+      2.5,
+      "1462-170145-0009"
+    ],
+    [
+      5.6,
+      "1462-170145-0014"
+    ],
+    [
+      13.45,
+      "1462-170142-0039"
+    ]
+  ],
+  "rt": 0.38,
+  "delay": 58,
+  "gain": 1.0,
+  "change": 9.1,
+  "new": 206,
+  "drive": 0.65,
+  "seed": 91402,
+  "regions": [
+    [
+      0,
+      "Far only"
+    ],
+    [
+      2.5,
+      "Double talk"
+    ],
+    [
+      9.1,
+      "Path shift"
+    ],
+    [
+      11.1,
+      "Recovery"
+    ],
+    [
+      13.45,
+      "Double talk"
+    ]
+  ],
+  "scale": 1.0,
+  "samples": 294400,
+  "tracks": {
+    "mic": "7549c0d9a11a6a64ae615a34e0218fea43f474e5bbf860c642fddef4c6a1b12c",
+    "nlms": "3a80ce0d24d98b9ad68494ac5511de80ab6fdfa373eb7644501b4f060c594e88",
+    "mdf": "dc0b9990d472f491c60d778b7ebdc9e517cbfbb507159f35dc86bd7c146c8a82",
+    "near": "b711cf0de9b4dc111d7c1d00c26049c8cf4ab9428075eeb24a0c652441bee577",
+    "far": "4af78fe6b4e0e658fc1f225c6184b5425e35d6d9be0cad583569a4e08401c145",
+    "hybrid": "c8e47243d021341b8fc808f28f5183a184ca4d003fcbbc0392068a54ac521ea7"
+  }
+}
