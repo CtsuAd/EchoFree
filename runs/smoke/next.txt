@@ -1,0 +1,2 @@
+Check small-sample convergence
+Completed. Training loss fell from 0.577 to 0.185. Proceeded to full training.

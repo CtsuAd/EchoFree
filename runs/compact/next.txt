@@ -1,0 +1,2 @@
+Compare best.pt on frozen validation cases and inspect speech loss
+Completed. Smaller network, four short validation windows below -6 dB. Retained the 96-unit voice model.

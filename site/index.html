@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e1113">
+<title>EchoFree · Acoustic Echo Cancellation Lab</title>
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><img src="mark.svg" width="39" height="36" alt="">EchoFree</div>
+  <span class="subtitle">Acoustic Echo Cancellation Lab</span>
+  <nav aria-label="Workspace" id="modes">
+    <button data-mode="listen" aria-pressed="true">Listen</button>
+    <button data-mode="blind" aria-pressed="false">Blind test</button>
+    <button data-mode="lab" aria-pressed="false">Signal lab</button>
+  </nav>
+  <button id="help" class="icon" title="Field guide and shortcuts" aria-label="Field guide and shortcuts"></button>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div><h1 id="title">Listen for the echo</h1>
+    <p id="subtitle">Play a scene. Switch tracks mid-sentence to hear what each filter keeps.</p></div>
+    <button id="keys" class="plain"></button>
+  </div>
+  <section id="scenes" aria-label="Listening scenes"></section>
+  <section id="params" hidden aria-label="Local processing parameters">
+    <label>Echo delay <output id="delayValue" for="delay"></output><input id="delay" type="range" min="6" max="110" value="32"></label>
+    <label>Echo level <output id="strengthValue" for="strength"></output><input id="strength" type="range" min="10" max="120" value="80" step="5"></label>
+    <label>NLMS step size <output id="stepValue" for="step"></output><input id="step" type="range" min="0" max="1.2" value=".28" step=".02"></label>
+    <button id="process">Process clip</button>
+  </section>
+  <section class="deck" aria-label="Synchronized audio player">
+    <div class="transport">
+      <button class="play" id="play" aria-label="Play" disabled></button>
+      <button class="icon" id="rewind" aria-label="Return to start" title="Return to start"></button>
+      <div class="time"><span id="counter">00:00.00</span><span class="slash">/</span><span id="total">00:18.80</span></div>
+      <button class="toggle" id="loop" aria-pressed="false" title="Loop selection (L)"></button>
+      <span class="tag" id="engine">Precomputed</span>
+      <div class="vol"><button id="mute" class="icon" aria-label="Mute"></button>
+      <input type="range" min="0" max="100" id="volume" value="38" aria-label="Volume"><span id="volText">38%</span></div>
+    </div>
+    <div class="message" role="status" id="status">Loading scene…</div>
+    <div class="editor">
+      <aside>
+        <div class="cap">Monitor <span id="trackCount">6 tracks</span></div>
+        <div id="tracks" aria-label="Monitor track" role="group"></div>
+      </aside>
+      <div id="chart">
+        <div id="regions" aria-label="Loop a section"></div>
+        <div id="timeline" role="slider" aria-label="Playhead. Drag across a range to loop." aria-valuemin="0" aria-valuemax="18.8" aria-valuenow="0" tabindex="0">
+          <canvas id="ruler"></canvas>
+          <div class="wavearea"><canvas id="wave" aria-label="Waveform at a fixed gain"></canvas><span class="axis wav">AMP</span></div>
+          <div class="specarea"><canvas id="spec" aria-label="Magnitude spectrogram from zero to eight kilohertz"></canvas>
+            <span class="axis top">8 kHz</span><span class="axis mid">4 kHz</span><span class="axis bottom">0 Hz</span>
+          </div>
+          <div id="range" hidden></div><div id="head"></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span id="format">16 kHz · Mono</span>
+      <span id="tip">Click to seek · Drag to loop</span>
+      <span class="scale">−85 <i></i> −15 dBFS</span>
+    </div>
+  </section>
+  <div id="vote" hidden>
+    <span id="question" aria-live="polite">Which sounds more natural?</span>
+    <button id="voteA">Choose A</button><button id="voteB">Choose B</button>
+    <button id="shuffle">New pair</button>
+  </div>
+  <section class="detail">
+    <div><h2 id="cueTitle">Listening cue</h2><p id="cue"></p></div>
+    <div><h2 id="methodTitle">Mic input</h2><p id="method"></p></div>
+  </section>
+  <footer><span>EchoFree <span class="sep">/</span> Acoustic Echo Cancellation Lab</span>
+    <button class="plain" id="credits">Sources &amp; method</button></footer>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+  <form method="dialog"><button class="icon" id="close" aria-label="Close guide">×</button></form>
+  <h2 id="guide-title">Field guide</h2>
+  <p>The far-end reader plays through a loudspeaker. The microphone picks up a delayed copy plus the near-end reader and noise. Keep the near voice and remove the copy.</p>
+  <h3>Transport</h3>
+  <dl><dt>Play or pause</dt><dd>Space</dd><dt>Switch monitor</dt><dd>1 – 6</dd>
+  <dt>Step one second</dt><dd>← &nbsp; →</dd><dt>Toggle loop</dt><dd>L</dd><dt>Start over</dt><dd>Home</dd></dl>
+  <p>Select a chapter to hear it on repeat. Drag across the waveform for a custom loop. Click outside the loop to clear it. Use the volume slider before comparing tracks.</p>
+  <h3>What runs here</h3>
+  <p>Listen and Blind test play aligned, precomputed audio at a shared gain. File processing uses 10 ms blocks. Hybrid adds 10 ms of overlap. These buffers are drained and trimmed before export. Device playback latency is separate.</p>
+  <p>Signal lab mixes the two dry tracks and runs a short time-domain filter in a worker on this device. No microphone, upload or online inference. Blind choices stay in this browser and have no scientific weight.</p>
+  <h3>Recordings</h3>
+  <p>John Rose (1272) and E. Tavano (1462) read separate passages. These are simulations of calls using
+  <a href="https://www.openslr.org/12/">LibriSpeech</a> by V. Panayotov, G. Chen, D. Povey and S. Khudanpur, from LibriVox, under
+  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Edited, mixed with simulated rooms and noise, then filtered. No endorsement implied.</p>
+  <p><a href="credits.txt">Full clip and license notes</a></p>
+</dialog>
+<script type="module" src="app.js"></script>
+</body></html>

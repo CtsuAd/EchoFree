@@ -1,0 +1,2 @@
+Compare best.pt on frozen validation cases and inspect speech loss
+Completed. Five of 436 active validation windows fell below -6 dB. Compared stronger speech penalties.

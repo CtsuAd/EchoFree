@@ -1,0 +1,2 @@
+Compare best.pt on frozen validation cases and inspect speech loss
+Completed. Investigated suppression of quiet near speech using a local band decoder.

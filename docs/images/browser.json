@@ -1,0 +1,38 @@
+[
+  {
+    "mobile": false,
+    "prefix": "/",
+    "requests": 37,
+    "console_errors": [],
+    "peak": 0.061650387942790985,
+    "worker_peak": 0.029394447803497314,
+    "browser": "158.0.8127.108"
+  },
+  {
+    "mobile": true,
+    "prefix": "/",
+    "requests": 37,
+    "console_errors": [],
+    "peak": 0.061650387942790985,
+    "worker_peak": 0.029394447803497314,
+    "browser": "158.0.8127.108"
+  },
+  {
+    "mobile": false,
+    "prefix": "EchoFree",
+    "requests": 37,
+    "console_errors": [],
+    "peak": 0.061650387942790985,
+    "worker_peak": 0.029394447803497314,
+    "browser": "158.0.8127.108"
+  },
+  {
+    "mobile": true,
+    "prefix": "EchoFree",
+    "requests": 37,
+    "console_errors": [],
+    "peak": 0.061650387942790985,
+    "worker_peak": 0.029394447803497314,
+    "browser": "158.0.8127.108"
+  }
+]

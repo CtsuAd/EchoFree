@@ -1,0 +1,2 @@
+Compare best.pt on frozen validation cases and inspect speech loss
+Selected after the validation comparisons. One short validation window below -6 dB. Frozen results and failure analysis are in docs/REPORT.md.

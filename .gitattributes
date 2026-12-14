@@ -1,0 +1,9 @@
+# Preserve frozen manifest and implementation digests across checkouts.
+* -text whitespace=cr-at-eol
+*.py diff=python
+*.md diff
+*.csv diff
+*.json diff
+*.wav binary
+*.pt binary
+*.png binary

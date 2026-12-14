@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="375" viewBox="0 0 1180 375" role="img" aria-labelledby="name desc">
+<title id="name">EchoFree signal flow</title>
+<desc id="desc">The far-end reference and microphone enter alignment and a partitioned echo filter. The residual goes through a causal mask and overlap-add. An alternative short NLMS filter is evaluated in parallel. The dry near end is used only for supervision and scoring.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" orient="auto" refX="9" refY="5" markerWidth="6" markerHeight="6"><path fill="#93a5ab" d="M0 0 10 5 0 10Z"/></marker>
+ <style>text{font-family:Arial,sans-serif;fill:#f2f6f7;font-size:17px;font-weight:600} .tiny{font:14px Consolas,monospace;fill:#b6c3cb}.accent{fill:#67e2c5}.warm{fill:#fac47a}.box{fill:#20292f;stroke:#43535b;stroke-width:1.5} .flow{fill:none;stroke:#93a5ab;stroke-width:1.9;marker-end:url(#arrow)}</style>
+</defs>
+<rect x="1" y="1" width="1178" height="373" rx="16" fill="#101519"/>
+<text x="35" y="42" class="tiny accent" style="letter-spacing:1.6px">INFERENCE   /   16 kHz MONO</text>
+<text x="1144" y="42" text-anchor="end" class="tiny">10 ms blocks · persistent state</text>
+<g class="box"><rect x="34" y="77" width="167" height="62" rx="8"/><rect x="34" y="162" width="167" height="62" rx="8"/>
+<rect x="247" y="97" width="166" height="108" rx="8"/>
+<rect x="465" y="97" width="198" height="108" rx="8"/>
+<rect x="726" y="97" width="213" height="108" rx="8" style="stroke:#418c82;fill:#162b2b"/>
+<rect x="994" y="97" width="151" height="108" rx="8"/>
+<rect x="465" y="242" width="198" height="63" rx="8"/>
+</g>
+<g text-anchor="middle">
+ <text x="117" y="114" class="warm">Far reference</text><text x="117" y="199">Microphone</text>
+ <text x="330" y="130">Align delay</text><text x="330" y="157" class="tiny">GCC-PHAT</text><text x="330" y="180" class="tiny">0–250 ms</text>
+ <text x="564" y="130">Estimate echo</text><text x="564" y="157" class="tiny">16 partitions</text><text x="564" y="180" class="tiny">160 ms tail</text>
+ <text x="832" y="130" class="accent">Suppress residual</text><text x="832" y="157" class="tiny">Causal GRU</text><text x="832" y="180" class="tiny">40 band gains</text>
+ <text x="1069" y="130" class="accent">Hybrid</text><text x="1069" y="157" class="tiny">Overlap-add</text><text x="1069" y="180" class="tiny">+10 ms</text>
+ <text x="564" y="268">NLMS alternative</text><text x="564" y="290" class="tiny">768 taps · 48 ms</text>
+</g>
+<path class="flow" d="M201 108H224V131H245"/><path class="flow" d="M201 193H224V171H245"/>
+<path class="flow" d="M413 151H463"/><path class="flow" d="M663 151H724"/><path class="flow" d="M939 151H992"/>
+<path class="flow" d="M330 205V273H463"/>
+<path class="flow" d="M693 151V273H724"/><text x="740" y="279" class="tiny">Frequency-domain output</text>
+<path d="M34 322H1145" stroke="#35444d"/>
+<text x="35" y="351" class="tiny warm">OFFLINE ONLY</text>
+<text x="191" y="351" class="tiny">Dry near voice and true echo are used for simulation, training targets and evaluation.</text>
+</svg>

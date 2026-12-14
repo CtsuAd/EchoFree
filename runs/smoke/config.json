@@ -1,0 +1,24 @@
+{
+  "args": {
+    "name": "smoke",
+    "epochs": 36,
+    "batch": 12,
+    "hidden": 96,
+    "seed": 413,
+    "count": 12,
+    "voice": 1.0,
+    "lr": 0.0025,
+    "local": false,
+    "cpu": false,
+    "smoke": true
+  },
+  "examples": 12,
+  "seconds": 72,
+  "parameters": 150472,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "feature_hash": "c4beba16686ed6f8091d7b854b1f416c54749f998de33be51189080960a270c8",
+  "script": "fffe8d4013bfe4b137830ab1e1193353042581530d9c9c632c26f838d7fbcb67",
+  "model_code": "0333030dfd32fa781d2446b8ad472a21e53d2faa1968fe2d998830d16efbf061"
+}

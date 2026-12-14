@@ -1,0 +1,21 @@
+{
+  "fs": 16000,
+  "hop": 160,
+  "demo": ["1272", "1462"],
+  "val": ["174", "1673", "2412", "3536", "6313", "1988", "7976", "84"],
+  "seed": {"train": 5400000, "val": 6200000, "test": 7500000},
+  "train_examples": 2400,
+  "val_examples": 160,
+  "train_seconds": 6,
+  "eval_seconds": 10,
+  "test_pairs": 20,
+  "val_pairs": 4,
+  "cases": ["far", "near", "double-6", "double0", "double+6", "change", "hall"],
+  "test_extra": ["measured"],
+  "paired_draws": 10000,
+  "bootstrap_seed": 27182,
+  "recovery_db": 10,
+  "recovery_window_ms": 250,
+  "recovery_consecutive": 2,
+  "detail": "Double talk starts after 2 s of far-end warm-up. For change, switch at 5 s. Recovery is the end of the second consecutive eligible, non-overlapping window above threshold. Censor at 5 s and report misses. Never drop those trials from restricted times."
+}

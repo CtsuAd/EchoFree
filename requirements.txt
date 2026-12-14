@@ -1,0 +1,10 @@
+# Python 3.12. Choose an appropriate PyTorch wheel separately.
+numpy==2.2.6
+scipy==1.15.3
+soundfile==0.13.1
+numba==0.61.2
+matplotlib==3.10.3
+pytest==8.4.1
+psutil==7.0.0
+playwright==1.56.0
+requests==2.32.5

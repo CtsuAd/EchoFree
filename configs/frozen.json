@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-14T02:28:15.693893+00:00",
+  "run": "voice",
+  "decision": "Choose local decoder, 96 units and voice weight 2. Among comparable validation models it preserves the most near speech at the fifth percentile and in the long room. Accept lower SI-SDR improvement than the unweighted local model.",
+  "validation_audit": "b579da3479aecffdb4219cfff5bf6842054250f39aa2f73424f21bfd59aa0611",
+  "files": {
+    "echofree/dsp.py": "4531f400e7740eb5eefcca618cb93bd20b18a03a92d7f0ee8885dd097f4c65d1",
+    "echofree/features.py": "c81caefbcb50c7eb3829aa761e446087255281f64515ada4483410fef4a28d17",
+    "echofree/model.py": "0333030dfd32fa781d2446b8ad472a21e53d2faa1968fe2d998830d16efbf061",
+    "echofree/metrics.py": "6cf43bd82b1519689a954cf6b2a728a9dd31324203038fb6dc0c3e46698ae9dd",
+    "echofree/mix.py": "62bf369ce954c4741cbdd46ce25684c4e06ecbc225b7a65b1d6c450e2ddd46a3",
+    "echofree/rooms.py": "d396242d5749e733ec339bf40ad43a665a273c3d06469680ce1cdd79a94f6c31",
+    "echofree/evaluate.py": "3b3ae31e802037b2c950b65462a191b90215bf7367923ac0fba03aca44c8da31",
+    "echofree/corpus.py": "b933be94c2a09f3b898a9eef408108952da47b940f1b0750343c5ff8d3269bc6",
+    "configs/study.json": "592805f1ba765dd7a24d7c22b513fafda878de04b78e0de533994a4d314253c8",
+    "configs/test.json": "41c76ea9d671fd210b7a4edf01b199eddcd554242d583d6aa7766f3fbc5314b6",
+    "configs/val.json": "b28baddd47c820c54c3d765357e9ab3253a7cb727655968a75d908c216b68d5e",
+    "configs/sources.csv": "80df75014abe5c223282850f49b0466e21936a29d2fd20d7ff00f578ca4366c5",
+    "configs/rooms.csv": "d06817a7b4ee482cb7af1cac94f525f8c841bea0eeb085165c0e068c0a182611",
+    "configs/external.csv": "ef96f017b919981c1acf7f35f9d13e50dc495f94c23fbf07fe9ac12480f39209",
+    "weights/echofree.pt": "fbce03c7af219b2e8119fbc067a78daa4dfb18194bcfb56e4559d583a9ba4525"
+  }
+}

@@ -1,0 +1,1248 @@
+[
+ {
+  "case": "far",
+  "clock_ppm": 0.0,
+  "delay": 3096,
+  "drive": 1.0336405539969296,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/84/121550/84-121550-0000.flac",
+    0,
+    134960
+   ],
+   [
+    "LibriSpeech/dev-clean/84/121123/84-121123-0016.flac",
+    23298,
+    48338
+   ]
+  ],
+  "group": 0,
+  "level": 0.04842525354116236,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1673/143396/1673-143396-0019.flac",
+    72536,
+    232536
+   ]
+  ],
+  "new_delay": 2016,
+  "noise_db": -49.31151971510033,
+  "reflections": 0.6010199701382487,
+  "room_seed": 12420000,
+  "rt": 0.5242085828636157,
+  "seed": 6210000,
+  "ser": 5.4236759876822624,
+  "speakers": [
+   "84",
+   "1673"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "near",
+  "clock_ppm": 0.0,
+  "delay": 1302,
+  "drive": 3.3912008750279736,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/84/121550/84-121550-0000.flac",
+    0,
+    134960
+   ],
+   [
+    "LibriSpeech/dev-clean/84/121123/84-121123-0016.flac",
+    23298,
+    48338
+   ]
+  ],
+  "group": 0,
+  "level": 0.04758188436242385,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1673/143396/1673-143396-0019.flac",
+    72536,
+    232536
+   ]
+  ],
+  "new_delay": 3142,
+  "noise_db": -51.72988391739672,
+  "reflections": 0.4442592489812287,
+  "room_seed": 12420002,
+  "rt": 0.47767691583983796,
+  "seed": 6210001,
+  "ser": -3.08072280736976,
+  "speakers": [
+   "84",
+   "1673"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double-6",
+  "clock_ppm": -10.947517023188931,
+  "delay": 1840,
+  "drive": 4.967254430520533,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/84/121550/84-121550-0000.flac",
+    0,
+    134960
+   ],
+   [
+    "LibriSpeech/dev-clean/84/121123/84-121123-0016.flac",
+    23298,
+    48338
+   ]
+  ],
+  "group": 0,
+  "level": 0.054708275806115626,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1673/143396/1673-143396-0019.flac",
+    72536,
+    232536
+   ]
+  ],
+  "new_delay": 427,
+  "noise_db": -43.24326588684535,
+  "reflections": 0.6163591893762634,
+  "room_seed": 12420004,
+  "rt": 0.45277462017890646,
+  "seed": 6210002,
+  "ser": -6.0,
+  "speakers": [
+   "84",
+   "1673"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double0",
+  "clock_ppm": -10.947517023188931,
+  "delay": 1840,
+  "drive": 4.967254430520533,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/84/121550/84-121550-0000.flac",
+    0,
+    134960
+   ],
+   [
+    "LibriSpeech/dev-clean/84/121123/84-121123-0016.flac",
+    23298,
+    48338
+   ]
+  ],
+  "group": 0,
+  "level": 0.054708275806115626,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1673/143396/1673-143396-0019.flac",
+    72536,
+    232536
+   ]
+  ],
+  "new_delay": 427,
+  "noise_db": -43.24326588684535,
+  "reflections": 0.6163591893762634,
+  "room_seed": 12420004,
+  "rt": 0.45277462017890646,
+  "seed": 6210002,
+  "ser": 0.0,
+  "speakers": [
+   "84",
+   "1673"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double+6",
+  "clock_ppm": -10.947517023188931,
+  "delay": 1840,
+  "drive": 4.967254430520533,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/84/121550/84-121550-0000.flac",
+    0,
+    134960
+   ],
+   [
+    "LibriSpeech/dev-clean/84/121123/84-121123-0016.flac",
+    23298,
+    48338
+   ]
+  ],
+  "group": 0,
+  "level": 0.054708275806115626,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1673/143396/1673-143396-0019.flac",
+    72536,
+    232536
+   ]
+  ],
+  "new_delay": 427,
+  "noise_db": -43.24326588684535,
+  "reflections": 0.6163591893762634,
+  "room_seed": 12420004,
+  "rt": 0.45277462017890646,
+  "seed": 6210002,
+  "ser": 6.0,
+  "speakers": [
+   "84",
+   "1673"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "change",
+  "clock_ppm": 0.0,
+  "delay": 3113,
+  "drive": 3.2083730452553216,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/84/121550/84-121550-0000.flac",
+    0,
+    134960
+   ],
+   [
+    "LibriSpeech/dev-clean/84/121123/84-121123-0016.flac",
+    23298,
+    48338
+   ]
+  ],
+  "group": 0,
+  "level": 0.05374678000315147,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1673/143396/1673-143396-0019.flac",
+    72536,
+    232536
+   ]
+  ],
+  "new_delay": 327,
+  "noise_db": -40.429957029204736,
+  "reflections": 0.48197944440602114,
+  "room_seed": 12420010,
+  "rt": 0.3499657306745918,
+  "seed": 6210005,
+  "ser": 7.0523519740238,
+  "speakers": [
+   "84",
+   "1673"
+  ],
+  "split": "val",
+  "switch": 80000
+ },
+ {
+  "case": "hall",
+  "clock_ppm": 0.0,
+  "delay": 3224,
+  "drive": 3.620689020380938,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/84/121550/84-121550-0000.flac",
+    0,
+    134960
+   ],
+   [
+    "LibriSpeech/dev-clean/84/121123/84-121123-0016.flac",
+    23298,
+    48338
+   ]
+  ],
+  "group": 0,
+  "level": 0.04381943504572631,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1673/143396/1673-143396-0019.flac",
+    72536,
+    232536
+   ]
+  ],
+  "new_delay": 1581,
+  "noise_db": -46.969133524666184,
+  "reflections": 1.2741472995743361,
+  "room_seed": 12420012,
+  "rt": 0.746257295699794,
+  "seed": 6210006,
+  "ser": 0.0,
+  "speakers": [
+   "84",
+   "1673"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "far",
+  "clock_ppm": 12.453294658445039,
+  "delay": 3269,
+  "drive": 4.465183299082649,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/2412/153954/2412-153954-0006.flac",
+    1183,
+    161183
+   ]
+  ],
+  "group": 1,
+  "level": 0.03963911565762857,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0004.flac",
+    0,
+    75760
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0022.flac",
+    0,
+    64320
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110523/7976-110523-0008.flac",
+    85369,
+    105289
+   ]
+  ],
+  "new_delay": 1256,
+  "noise_db": -47.69797919324134,
+  "reflections": 0.6237447601524324,
+  "room_seed": 12420200,
+  "rt": 0.5231162216572955,
+  "seed": 6210100,
+  "ser": 3.4134740639107246,
+  "speakers": [
+   "2412",
+   "7976"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "near",
+  "clock_ppm": 0.0,
+  "delay": 797,
+  "drive": 0.8350564357297545,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/2412/153954/2412-153954-0006.flac",
+    1183,
+    161183
+   ]
+  ],
+  "group": 1,
+  "level": 0.0435598540031364,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0004.flac",
+    0,
+    75760
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0022.flac",
+    0,
+    64320
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110523/7976-110523-0008.flac",
+    85369,
+    105289
+   ]
+  ],
+  "new_delay": 3227,
+  "noise_db": -50.69998370904028,
+  "reflections": 0.2936092268199847,
+  "room_seed": 12420202,
+  "rt": 0.168366751573835,
+  "seed": 6210101,
+  "ser": -4.509624576951703,
+  "speakers": [
+   "2412",
+   "7976"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double-6",
+  "clock_ppm": 8.66950619135191,
+  "delay": 2538,
+  "drive": 4.382770564099911,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/2412/153954/2412-153954-0006.flac",
+    1183,
+    161183
+   ]
+  ],
+  "group": 1,
+  "level": 0.04986100669866554,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0004.flac",
+    0,
+    75760
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0022.flac",
+    0,
+    64320
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110523/7976-110523-0008.flac",
+    85369,
+    105289
+   ]
+  ],
+  "new_delay": 1288,
+  "noise_db": -40.05217924510605,
+  "reflections": 0.47137319314444404,
+  "room_seed": 12420204,
+  "rt": 0.3835904983582761,
+  "seed": 6210102,
+  "ser": -6.0,
+  "speakers": [
+   "2412",
+   "7976"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double0",
+  "clock_ppm": 8.66950619135191,
+  "delay": 2538,
+  "drive": 4.382770564099911,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/2412/153954/2412-153954-0006.flac",
+    1183,
+    161183
+   ]
+  ],
+  "group": 1,
+  "level": 0.04986100669866554,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0004.flac",
+    0,
+    75760
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0022.flac",
+    0,
+    64320
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110523/7976-110523-0008.flac",
+    85369,
+    105289
+   ]
+  ],
+  "new_delay": 1288,
+  "noise_db": -40.05217924510605,
+  "reflections": 0.47137319314444404,
+  "room_seed": 12420204,
+  "rt": 0.3835904983582761,
+  "seed": 6210102,
+  "ser": 0.0,
+  "speakers": [
+   "2412",
+   "7976"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double+6",
+  "clock_ppm": 8.66950619135191,
+  "delay": 2538,
+  "drive": 4.382770564099911,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/2412/153954/2412-153954-0006.flac",
+    1183,
+    161183
+   ]
+  ],
+  "group": 1,
+  "level": 0.04986100669866554,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0004.flac",
+    0,
+    75760
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0022.flac",
+    0,
+    64320
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110523/7976-110523-0008.flac",
+    85369,
+    105289
+   ]
+  ],
+  "new_delay": 1288,
+  "noise_db": -40.05217924510605,
+  "reflections": 0.47137319314444404,
+  "room_seed": 12420204,
+  "rt": 0.3835904983582761,
+  "seed": 6210102,
+  "ser": 6.0,
+  "speakers": [
+   "2412",
+   "7976"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "change",
+  "clock_ppm": 0.0,
+  "delay": 2246,
+  "drive": 4.609905713378277,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/2412/153954/2412-153954-0006.flac",
+    1183,
+    161183
+   ]
+  ],
+  "group": 1,
+  "level": 0.0444569409352843,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0004.flac",
+    0,
+    75760
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0022.flac",
+    0,
+    64320
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110523/7976-110523-0008.flac",
+    85369,
+    105289
+   ]
+  ],
+  "new_delay": 3296,
+  "noise_db": -53.74900987369591,
+  "reflections": 0.3435348509108821,
+  "room_seed": 12420210,
+  "rt": 0.353992541961175,
+  "seed": 6210105,
+  "ser": -1.4596598644298453,
+  "speakers": [
+   "2412",
+   "7976"
+  ],
+  "split": "val",
+  "switch": 80000
+ },
+ {
+  "case": "hall",
+  "clock_ppm": 0.0,
+  "delay": 1202,
+  "drive": 2.2335606868835747,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/2412/153954/2412-153954-0006.flac",
+    1183,
+    161183
+   ]
+  ],
+  "group": 1,
+  "level": 0.061214464880763944,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0004.flac",
+    0,
+    75760
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110124/7976-110124-0022.flac",
+    0,
+    64320
+   ],
+   [
+    "LibriSpeech/dev-clean/7976/110523/7976-110523-0008.flac",
+    85369,
+    105289
+   ]
+  ],
+  "new_delay": 2338,
+  "noise_db": -39.71061545577441,
+  "reflections": 1.002506154569588,
+  "room_seed": 12420212,
+  "rt": 1.0983925093525333,
+  "seed": 6210106,
+  "ser": 0.0,
+  "speakers": [
+   "2412",
+   "7976"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "far",
+  "clock_ppm": 0.0,
+  "delay": 1533,
+  "drive": 3.4945976899066302,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/174/84280/174-84280-0012.flac",
+    11940,
+    171940
+   ]
+  ],
+  "group": 2,
+  "level": 0.04002714735622963,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/3536/8226/3536-8226-0012.flac",
+    0,
+    60560
+   ],
+   [
+    "LibriSpeech/dev-clean/3536/23268/3536-23268-0027.flac",
+    11665,
+    111105
+   ]
+  ],
+  "new_delay": 2583,
+  "noise_db": -40.763496154016835,
+  "reflections": 0.6000104710728752,
+  "room_seed": 12420400,
+  "rt": 0.40753177091032833,
+  "seed": 6210200,
+  "ser": -3.7099433515690663,
+  "speakers": [
+   "174",
+   "3536"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "near",
+  "clock_ppm": -0.6332328042662247,
+  "delay": 2982,
+  "drive": 1.7118453560705447,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/174/84280/174-84280-0012.flac",
+    11940,
+    171940
+   ]
+  ],
+  "group": 2,
+  "level": 0.03212871936459681,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/3536/8226/3536-8226-0012.flac",
+    0,
+    60560
+   ],
+   [
+    "LibriSpeech/dev-clean/3536/23268/3536-23268-0027.flac",
+    11665,
+    111105
+   ]
+  ],
+  "new_delay": 2202,
+  "noise_db": -39.680543930059244,
+  "reflections": 0.5963870382658578,
+  "room_seed": 12420402,
+  "rt": 0.18775571989092668,
+  "seed": 6210201,
+  "ser": 3.2773498257113616,
+  "speakers": [
+   "174",
+   "3536"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double-6",
+  "clock_ppm": 0.0,
+  "delay": 401,
+  "drive": 4.015557236728204,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/174/84280/174-84280-0012.flac",
+    11940,
+    171940
+   ]
+  ],
+  "group": 2,
+  "level": 0.030499141964092133,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/3536/8226/3536-8226-0012.flac",
+    0,
+    60560
+   ],
+   [
+    "LibriSpeech/dev-clean/3536/23268/3536-23268-0027.flac",
+    11665,
+    111105
+   ]
+  ],
+  "new_delay": 1451,
+  "noise_db": -46.46247560027095,
+  "reflections": 0.6730826116872467,
+  "room_seed": 12420404,
+  "rt": 0.203465287024276,
+  "seed": 6210202,
+  "ser": -6.0,
+  "speakers": [
+   "174",
+   "3536"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double0",
+  "clock_ppm": 0.0,
+  "delay": 401,
+  "drive": 4.015557236728204,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/174/84280/174-84280-0012.flac",
+    11940,
+    171940
+   ]
+  ],
+  "group": 2,
+  "level": 0.030499141964092133,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/3536/8226/3536-8226-0012.flac",
+    0,
+    60560
+   ],
+   [
+    "LibriSpeech/dev-clean/3536/23268/3536-23268-0027.flac",
+    11665,
+    111105
+   ]
+  ],
+  "new_delay": 1451,
+  "noise_db": -46.46247560027095,
+  "reflections": 0.6730826116872467,
+  "room_seed": 12420404,
+  "rt": 0.203465287024276,
+  "seed": 6210202,
+  "ser": 0.0,
+  "speakers": [
+   "174",
+   "3536"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double+6",
+  "clock_ppm": 0.0,
+  "delay": 401,
+  "drive": 4.015557236728204,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/174/84280/174-84280-0012.flac",
+    11940,
+    171940
+   ]
+  ],
+  "group": 2,
+  "level": 0.030499141964092133,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/3536/8226/3536-8226-0012.flac",
+    0,
+    60560
+   ],
+   [
+    "LibriSpeech/dev-clean/3536/23268/3536-23268-0027.flac",
+    11665,
+    111105
+   ]
+  ],
+  "new_delay": 1451,
+  "noise_db": -46.46247560027095,
+  "reflections": 0.6730826116872467,
+  "room_seed": 12420404,
+  "rt": 0.203465287024276,
+  "seed": 6210202,
+  "ser": 6.0,
+  "speakers": [
+   "174",
+   "3536"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "change",
+  "clock_ppm": 0.0,
+  "delay": 2379,
+  "drive": 1.5144583520567636,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/174/84280/174-84280-0012.flac",
+    11940,
+    171940
+   ]
+  ],
+  "group": 2,
+  "level": 0.050942883124699634,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/3536/8226/3536-8226-0012.flac",
+    0,
+    60560
+   ],
+   [
+    "LibriSpeech/dev-clean/3536/23268/3536-23268-0027.flac",
+    11665,
+    111105
+   ]
+  ],
+  "new_delay": 1488,
+  "noise_db": -42.21838359263963,
+  "reflections": 0.6278199169355025,
+  "room_seed": 12420410,
+  "rt": 0.306859286898683,
+  "seed": 6210205,
+  "ser": -9.882511126160233,
+  "speakers": [
+   "174",
+   "3536"
+  ],
+  "split": "val",
+  "switch": 80000
+ },
+ {
+  "case": "hall",
+  "clock_ppm": -11.23799326236103,
+  "delay": 2064,
+  "drive": 3.7889941015340014,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/174/84280/174-84280-0012.flac",
+    11940,
+    171940
+   ]
+  ],
+  "group": 2,
+  "level": 0.037846654642691775,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/3536/8226/3536-8226-0012.flac",
+    0,
+    60560
+   ],
+   [
+    "LibriSpeech/dev-clean/3536/23268/3536-23268-0027.flac",
+    11665,
+    111105
+   ]
+  ],
+  "new_delay": 3114,
+  "noise_db": -38.63665242177298,
+  "reflections": 1.0639358322761276,
+  "room_seed": 12420412,
+  "rt": 0.7899401323889639,
+  "seed": 6210206,
+  "ser": 0.0,
+  "speakers": [
+   "174",
+   "3536"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "far",
+  "clock_ppm": 0.0,
+  "delay": 3241,
+  "drive": 1.8714807573403967,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/6313/66125/6313-66125-0011.flac",
+    0,
+    81920
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0010.flac",
+    0,
+    67680
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0021.flac",
+    176089,
+    186489
+   ]
+  ],
+  "group": 3,
+  "level": 0.04410350014274888,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1988/148538/1988-148538-0001.flac",
+    12280,
+    172280
+   ]
+  ],
+  "new_delay": 1864,
+  "noise_db": -51.09326745690255,
+  "reflections": 0.389372995526445,
+  "room_seed": 12420600,
+  "rt": 0.2690846526551569,
+  "seed": 6210300,
+  "ser": -5.1629801717679005,
+  "speakers": [
+   "6313",
+   "1988"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "near",
+  "clock_ppm": 0.0,
+  "delay": 1608,
+  "drive": 3.1798750311430166,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/6313/66125/6313-66125-0011.flac",
+    0,
+    81920
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0010.flac",
+    0,
+    67680
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0021.flac",
+    176089,
+    186489
+   ]
+  ],
+  "group": 3,
+  "level": 0.034667850169404275,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1988/148538/1988-148538-0001.flac",
+    12280,
+    172280
+   ]
+  ],
+  "new_delay": 632,
+  "noise_db": -44.55661007956158,
+  "reflections": 0.3658949090311088,
+  "room_seed": 12420602,
+  "rt": 0.6471143097492632,
+  "seed": 6210301,
+  "ser": 7.401310399619955,
+  "speakers": [
+   "6313",
+   "1988"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double-6",
+  "clock_ppm": 0.0,
+  "delay": 1822,
+  "drive": 0.4633046744224267,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/6313/66125/6313-66125-0011.flac",
+    0,
+    81920
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0010.flac",
+    0,
+    67680
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0021.flac",
+    176089,
+    186489
+   ]
+  ],
+  "group": 3,
+  "level": 0.04770567200272617,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1988/148538/1988-148538-0001.flac",
+    12280,
+    172280
+   ]
+  ],
+  "new_delay": 449,
+  "noise_db": -44.797516855472516,
+  "reflections": 0.7400028485601335,
+  "room_seed": 12420604,
+  "rt": 0.19728299242059097,
+  "seed": 6210302,
+  "ser": -6.0,
+  "speakers": [
+   "6313",
+   "1988"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double0",
+  "clock_ppm": 0.0,
+  "delay": 1822,
+  "drive": 0.4633046744224267,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/6313/66125/6313-66125-0011.flac",
+    0,
+    81920
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0010.flac",
+    0,
+    67680
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0021.flac",
+    176089,
+    186489
+   ]
+  ],
+  "group": 3,
+  "level": 0.04770567200272617,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1988/148538/1988-148538-0001.flac",
+    12280,
+    172280
+   ]
+  ],
+  "new_delay": 449,
+  "noise_db": -44.797516855472516,
+  "reflections": 0.7400028485601335,
+  "room_seed": 12420604,
+  "rt": 0.19728299242059097,
+  "seed": 6210302,
+  "ser": 0.0,
+  "speakers": [
+   "6313",
+   "1988"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "double+6",
+  "clock_ppm": 0.0,
+  "delay": 1822,
+  "drive": 0.4633046744224267,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/6313/66125/6313-66125-0011.flac",
+    0,
+    81920
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0010.flac",
+    0,
+    67680
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0021.flac",
+    176089,
+    186489
+   ]
+  ],
+  "group": 3,
+  "level": 0.04770567200272617,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1988/148538/1988-148538-0001.flac",
+    12280,
+    172280
+   ]
+  ],
+  "new_delay": 449,
+  "noise_db": -44.797516855472516,
+  "reflections": 0.7400028485601335,
+  "room_seed": 12420604,
+  "rt": 0.19728299242059097,
+  "seed": 6210302,
+  "ser": 6.0,
+  "speakers": [
+   "6313",
+   "1988"
+  ],
+  "split": "val",
+  "switch": null
+ },
+ {
+  "case": "change",
+  "clock_ppm": 5.972062218021666,
+  "delay": 1206,
+  "drive": 3.9298710912058086,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/6313/66125/6313-66125-0011.flac",
+    0,
+    81920
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0010.flac",
+    0,
+    67680
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0021.flac",
+    176089,
+    186489
+   ]
+  ],
+  "group": 3,
+  "level": 0.05121512041877803,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1988/148538/1988-148538-0001.flac",
+    12280,
+    172280
+   ]
+  ],
+  "new_delay": 2256,
+  "noise_db": -45.59835257583249,
+  "reflections": 0.7782606001783521,
+  "room_seed": 12420610,
+  "rt": 0.4504133431379196,
+  "seed": 6210305,
+  "ser": 10.366460022388516,
+  "speakers": [
+   "6313",
+   "1988"
+  ],
+  "split": "val",
+  "switch": 80000
+ },
+ {
+  "case": "hall",
+  "clock_ppm": 11.812262659946054,
+  "delay": 580,
+  "drive": 4.209558627898182,
+  "far": [
+   [
+    "LibriSpeech/dev-clean/6313/66125/6313-66125-0011.flac",
+    0,
+    81920
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0010.flac",
+    0,
+    67680
+   ],
+   [
+    "LibriSpeech/dev-clean/6313/66129/6313-66129-0021.flac",
+    176089,
+    186489
+   ]
+  ],
+  "group": 3,
+  "level": 0.056437841684543966,
+  "measured": null,
+  "n": 160000,
+  "near": [
+   [
+    "LibriSpeech/dev-clean/1988/148538/1988-148538-0001.flac",
+    12280,
+    172280
+   ]
+  ],
+  "new_delay": 2496,
+  "noise_db": -46.37679732336215,
+  "reflections": 1.238042320890425,
+  "room_seed": 12420612,
+  "rt": 0.905742993492501,
+  "seed": 6210306,
+  "ser": 0.0,
+  "speakers": [
+   "6313",
+   "1988"
+  ],
+  "split": "val",
+  "switch": null
+ }
+]

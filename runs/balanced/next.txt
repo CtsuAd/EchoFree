@@ -1,0 +1,2 @@
+Compare best.pt on frozen validation cases and inspect speech loss
+Completed. Best common loss but weaker fifth-percentile retention than voice. Kept for comparison.
